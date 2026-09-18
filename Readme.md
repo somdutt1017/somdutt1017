@@ -16,7 +16,7 @@ File: README.md
 
 ## 🚀 About Me
 - 🎓 Data Analyst student
-- 💼 4+ years experience as **Senior Operations Analyst Associate**
+- 💼 4+ years experience as **Senior Operations Analyst**
 - 📊 Worked on **real-world problem solving** using data (operations + performance insights)
 - 🧠 Data Science enthusiast (EDA, modeling basics, feature engineering)
 - 🤖 GenAI learner (AI-assisted analytics, workflow automation ideas)
