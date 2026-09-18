@@ -74,8 +74,7 @@ File: README.md
 ---
 
 ## 🤝 Connect
-- 📧 Email: **your-email@example.com**
-- 🔗 LinkedIn: **your-linkedin-url**
+- 📧 Email: **somdutt2635@gmail.com**
 - 🌐 Portfolio (optional): **your-portfolio-url**
 
 ---
